@@ -1,0 +1,14 @@
+.venv
+.git
+.gitignore
+.pytest_cache
+.ruff_cache
+.mypy_cache
+__pycache__
+*.pyc
+.env
+test_task.pdf
+extracted.txt
+tests
+README.md
+docker-compose.yml
